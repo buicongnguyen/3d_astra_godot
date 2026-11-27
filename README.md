@@ -1,6 +1,6 @@
 # Frontier Command · Godot + Blender
 
-An original 3D single-player RTS built in **Godot 4.7.2 / GDScript**, with original Blender 4.5.3 assets and animation. This repository is independent of the [Three.js edition](https://github.com/buicongnguyen/3d_astra).
+An original 3D single-player RTS built in **Godot 4.7.2 / GDScript**, with original Blender assets and animation (made with Blender 4.5.3 LTS; the generators run on the shared Blender 5.2.5 LTS since 2026-11-28). This repository is independent of the [Three.js edition](https://github.com/buicongnguyen/3d_astra).
 
 [Play the Godot web edition](https://buicongnguyen.github.io/3d_astra_godot/) · [Original plan](GODOT_BLENDER_PLAN.md) · [Executed improvements](IMPROVEMENT_PLAN.md) · [Review and verification](REVIEW_AND_VERIFICATION.md)
 
@@ -57,6 +57,8 @@ Open `http://127.0.0.1:4176/3d_astra_godot/`; web exports require HTTP(S), not f
 The Windows output is `build/windows/FrontierCommand.exe`. CI also preserves it as the **FrontierCommand-Windows** artifact. Exported binaries, tools, caches, and node_modules are excluded from Git.
 
 ## Rebuild Blender assets
+
+Use Blender 5.2.5 LTS. `$env:BLENDER` points at the machine's shared install (`C:\tools\blender\blender-5.2.5-windows-x64\blender.exe`); set it to another `blender.exe` to override. The committed models were made with 4.5.3; a 5.2.5 rebuild keeps the same triangles, materials, surfaces and clips (only `environment.glb`'s alloy crystal loses 16 triangles and the exporter lists scene roots in name order), so rebuild them only when a model changes.
 
 ```powershell
 & $env:BLENDER --background --python tools/blender/generate_assets.py

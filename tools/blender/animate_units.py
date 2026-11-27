@@ -1,5 +1,5 @@
 """Bake original rigid-part mechanical unit clips for Godot's AnimationPlayer.
-Run after generate_assets.py with Blender 4.5.3 in background mode.
+Run after generate_assets.py with Blender 5.2.5 LTS in background mode.
 No add-ons, external models, or downloaded animation libraries are used.
 """
 import bpy
