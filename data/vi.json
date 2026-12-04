@@ -2849,7 +2849,20 @@
     "Supply limit: construct a Relay.": "Hết quân số: hãy xây Trạm tiếp tế.",
     "Harvester cannot reach this site.": "Thợ mỏ không thể đến vị trí này.",
     "More actions": "Thêm lệnh",
-    "Custom battle": "Trận tùy chỉnh"
+    "Custom battle": "Trận tùy chỉnh",
+    "Camp life": "Đời sống doanh trại",
+    "Idle soldiers do push-ups, jumping jacks and laps round the Command core, fish at water, and tend a camp garden in Expeditions. Looks only.": "Lính rảnh rỗi chống đẩy, nhảy dang tay chân, chạy vòng quanh Sở chỉ huy, câu cá bên mặt nước và chăm vườn doanh trại trong chế độ Viễn chinh. Chỉ thay đổi hình ảnh.",
+    "Camera fade": "Làm mờ vật cản",
+    "On: buildings and units between the camera and your hero fade to a see-through pattern, and the camera moves in past cliffs. Off: they vanish at once.": "Bật: công trình và binh lính nằm giữa camera và anh hùng của bạn mờ dần thành dạng nhìn xuyên qua, và camera tiến lại gần khi vách đá che khuất. Tắt: chúng biến mất ngay.",
+    "Sky run": "Đường đua trên không",
+    "Fly through the gold ring to start": "Bay qua vòng vàng để bắt đầu",
+    "Ring": "Vòng",
+    "Run complete": "Hoàn thành đường đua",
+    "Leave bridge": "Rời buồng lái",
+    "Bridge · V · Ride in the cruiser's glass nose and watch the land below. Tap again to leave.": "Buồng lái · V · Ngồi trong mũi kính của tuần dương hạm và ngắm mặt đất bên dưới. Chạm lần nữa để rời.",
+    "Bonnet": "Mũi xe",
+    "Bonnet cam": "Camera mũi xe",
+    "Bridge view": "Buồng lái"
   },
   "patterns": [
     [
