@@ -2865,7 +2865,10 @@
     "Bonnet cam": "Camera mũi xe",
     "Bridge view": "Buồng lái",
     "Camp garrisons": "Đồn trú doanh trại",
-    "In Expeditions, neighbours' camps show their vehicles, aircraft and battle cruiser overhead. Looks only.": "Trong chế độ Viễn chinh, doanh trại của các nước láng giềng có xe, máy bay và chiến hạm của họ bay lơ lửng phía trên. Chỉ thay đổi hình ảnh."
+    "In Expeditions, neighbours' camps show their vehicles, aircraft and battle cruiser overhead. Looks only.": "Trong chế độ Viễn chinh, doanh trại của các nước láng giềng có xe, máy bay và chiến hạm của họ bay lơ lửng phía trên. Chỉ thay đổi hình ảnh.",
+    "Motion capture for Skywing's dances and emotes": "Ghi chuyển động cho các điệu nhảy và biểu cảm của Skywing",
+    "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.": "Dữ liệu dùng trong dự án này được lấy từ mocap.cs.cmu.edu. Cơ sở dữ liệu được tạo ra nhờ tài trợ NSF EIA-0196217.",
+    "Motion capture data: Open Motion Project by ACCAD / The Ohio State University, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Retargeted and edited.": "Dữ liệu ghi chuyển động: Open Motion Project của ACCAD / The Ohio State University, cấp phép theo CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Đã chuyển sang nhân vật khác và chỉnh sửa."
   },
   "patterns": [
     [
