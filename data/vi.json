@@ -4104,6 +4104,10 @@
     [
       "^Cancel (.+), (\\d+)%, (.+)$",
       "Hủy {1}, {2}%, {3}"
+    ],
+    [
+      "^Neighbour (\\d+)'s Skywing joins your flight\\.$",
+      "Cánh Trời của Hàng xóm {1} bay cùng đội hình của bạn."
     ]
   ]
 }
