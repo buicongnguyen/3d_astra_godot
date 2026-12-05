@@ -1,5 +1,23 @@
 {
   "messages": {
+    "Twin Lanes": "Hai Làn Đường",
+    "Twin Lanes, two forest roads side by side": "Hai Làn Đường, hai con đường rừng chạy song song",
+    "Ashfall runners race down two forest roads side by side. Tap your Ranger squad, then tap inside its orange circle: it runs there and holds, and enemies near it move at half speed. Hold for eight waves.": "Lính chạy nhanh Ashfall lao xuống hai con đường rừng song song. Chạm vào tiểu đội Xạ thủ, rồi chạm vào bên trong vòng tròn màu cam của nó: tiểu đội chạy tới đó và giữ chốt, kẻ địch ở gần chỉ đi được nửa tốc độ. Trụ vững tám đợt.",
+    "Move the squad to the road the runners take. Your towers do the killing.": "Đưa tiểu đội tới con đường lính chạy nhanh đang đi. Việc tiêu diệt để các tháp lo.",
+    "Hold the lanes for 8 waves": "Giữ hai làn đường trong 8 đợt",
+    "West lane": "Làn phía tây",
+    "East lane": "Làn phía đông",
+    "Ranger squad": "Tiểu đội Xạ thủ",
+    "RANGER SQUAD": "TIỂU ĐỘI XẠ THỦ",
+    "Post": "Chốt",
+    "Post: back to the middle of the circle": "Chốt: quay về giữa vòng tròn",
+    "Tap inside the orange circle to move the squad. Where it stands, enemies within 6 m move at half speed.": "Chạm vào bên trong vòng tròn màu cam để di chuyển tiểu đội. Nơi tiểu đội đứng, kẻ địch trong vòng 6 m chỉ đi được nửa tốc độ.",
+    "Pulled in to the edge of the circle.": "Đã kéo vào mép vòng tròn.",
+    "The squad cannot stand there.": "Tiểu đội không thể đứng ở đó.",
+    "Crew the pads. Then tap your Rangers and tap inside their orange circle to move them.": "Đặt quân lên các bệ. Rồi chạm vào các Xạ thủ và chạm vào bên trong vòng tròn màu cam để di chuyển họ.",
+    "The Rangers are back at their post.": "Các Xạ thủ đã trở lại chốt.",
+    "Rangers refitted to full strength.": "Các Xạ thủ đã được bổ sung đủ quân.",
+    "Ranger squad: tap to pick it, then tap inside its circle to move it": "Tiểu đội Xạ thủ: chạm để chọn, rồi chạm vào bên trong vòng tròn để di chuyển",
     "Wheels up! Try to keep up.": "Cất cánh! Theo kịp tôi nhé.",
     "Up we go. Hold my snacks.": "Lên nào. Giữ hộ tôi gói bánh.",
     "Skywing, airborne and fabulous.": "Cánh Trời đã bay, và rất ngầu.",
@@ -3023,6 +3041,14 @@
     "Motion capture data: Open Motion Project by ACCAD / The Ohio State University, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Retargeted and edited.": "Dữ liệu ghi chuyển động: Open Motion Project của ACCAD / The Ohio State University, cấp phép theo CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Đã chuyển sang nhân vật khác và chỉnh sửa."
   },
   "patterns": [
+    [
+      "^The Rangers are down: back at their post in (\\d+) seconds\\.$",
+      "Các Xạ thủ đã ngã: trở lại chốt sau {1} giây."
+    ],
+    [
+      "^The Rangers are down: back at their post in (\\d+) s\\.$",
+      "Các Xạ thủ đã ngã: trở lại chốt sau {1} giây."
+    ],
     [
       "^Seat (\\d)$",
       "Chỗ {1}"
