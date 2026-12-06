@@ -1,5 +1,7 @@
 {
   "messages": {
+    "Robot faces": "Mặt robot",
+    "Robot troopers' screen faces show eyes and brows that react in battle: angry when firing, hurt when hit, alarmed when badly damaged, happy after a win. Off shows the classic eye dots. Looks only.": "Mặt màn hình của lính robot có mắt và lông mày phản ứng trong trận: giận khi bắn, đau khi trúng đạn, hoảng hốt khi bị thương nặng, vui sau chiến thắng. Tắt để hiện mắt chấm cổ điển. Chỉ thay đổi hình ảnh.",
     "Try the Moon run": "Thử chuyến bay lên mặt trăng",
     "Clear Frontier's End in the Campaign to open the Moon run.": "Hoàn thành Tận cùng biên cương trong Chiến dịch để mở chuyến bay lên mặt trăng.",
     "One free Moon run on Relaxed": "Một chuyến bay lên mặt trăng miễn phí ở mức Chậm",
