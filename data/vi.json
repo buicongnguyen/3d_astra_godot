@@ -1,5 +1,10 @@
 {
   "messages": {
+    "First or third person view": "Góc nhìn thứ nhất hoặc thứ ba",
+    "· Shift sprint · Z slash · H 1st/3rd": "· Shift chạy nhanh · Z chém · H góc nhìn 1/3",
+    "1st": "Ngôi 1",
+    "3rd": "Ngôi 3",
+    "Slash": "Chém",
     "Moon run (preview)": "Chuyến bay lên mặt trăng (bản xem trước)",
     "Moon run": "Chuyến bay lên mặt trăng",
     "Preview · scene look test": "Bản xem trước · thử hình ảnh cảnh quay",
