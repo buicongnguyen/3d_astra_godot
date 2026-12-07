@@ -1,5 +1,11 @@
 {
   "messages": {
+    "Frost Wyrm": "Rồng băng",
+    "Frost Wyrmling": "Rồng băng non",
+    "Blizzard": "Bão tuyết",
+    "Snowblind": "Mù tuyết",
+    "Tamed snow creature": "Sinh vật xứ tuyết đã thuần",
+    "On the snow lands, Frostmere and Frozen Reach, the same power is a Blizzard and the nests hold Frost Wyrmlings and Frost Wyrms: the rules and numbers are the same.": "Trên các vùng tuyết, Hồ Băng Giá và Miền Băng Giá, sức mạnh ấy là Bão tuyết và các tổ có Rồng băng non cùng Rồng băng: luật chơi và các con số vẫn y như cũ.",
     "Hold the Weather Spire for a Sandstorm; tame a Dune Wyrm at its nest.": "Giữ Tháp thời tiết để gọi Bão cát; thuần một Rồng cát ở tổ của nó.",
     "Quick": "Nhanh",
     "Alone": "Một mình",
