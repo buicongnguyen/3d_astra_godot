@@ -1,5 +1,6 @@
 {
   "messages": {
+    "Hold the Weather Spire for a Sandstorm; tame a Dune Wyrm at its nest.": "Giữ Tháp thời tiết để gọi Bão cát; thuần một Rồng cát ở tổ của nó.",
     "Quick": "Nhanh",
     "Alone": "Một mình",
     "With wing": "Có đội hộ vệ",
@@ -3661,6 +3662,10 @@
     "Motion capture data: Open Motion Project by ACCAD / The Ohio State University, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Retargeted and edited.": "Dữ liệu ghi chuyển động: Open Motion Project của ACCAD / The Ohio State University, cấp phép theo CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Đã chuyển sang nhân vật khác và chỉnh sửa."
   },
   "patterns": [
+    [
+      "^A Battle rule for every skirmish battlefield\\. Hold the Weather Spire near the centre to call a Sandstorm with the one Sandstorm button: after a (\\d+) s warning that every side sees, enemies inside fire 30% slower and see only (\\d+) m for (\\d+) s, and your units inside are hidden from them\\. It recharges in (\\d+) s; a new holder waits (\\d+) s\\.$",
+      "Một luật trận cho mọi chiến trường giao tranh. Giữ Tháp thời tiết gần trung tâm để gọi Bão cát bằng nút Bão cát: sau {1} giây cảnh báo mà mọi phe đều thấy, địch trong bão bắn chậm hơn 30% và chỉ thấy {2} m trong {3} giây, còn quân của bạn trong bão được che giấu. Bão nạp lại sau {4} giây; người giữ mới phải chờ {5} giây."
+    ],
     [
       "^Iron Tide in the line: (\\d+)$",
       "Thủy Triều Sắt trên phòng tuyến: {1}"
