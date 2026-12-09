@@ -1,5 +1,9 @@
 {
   "messages": {
+    "Townsfolk follow a soldier on foot who comes close, at that soldier's pace. The Skywing cannot lead them.": "Người dân đi theo người lính đi bộ đến gần, theo tốc độ của người lính đó. Cánh Trời không dẫn họ được.",
+    "Lead them into a green ring: round the cruiser, or under the ark's beam. The green arrow points the way.": "Dẫn họ vào vòng xanh: quanh tuần dương hạm, hoặc dưới cột sáng của tàu cứu nạn. Mũi tên xanh chỉ đường.",
+    "To the cruiser": "Tới tuần dương hạm",
+    "To the ark": "Tới tàu cứu nạn",
     "Field concert": "Hòa nhạc dã chiến",
     "A song for your soldiers at night, from the pause menu.": "Một bài hát cho binh sĩ của bạn trong đêm, mở từ menu tạm dừng.",
     "The Field concert could not load. Try again.": "Không tải được Hòa nhạc dã chiến. Hãy thử lại.",
