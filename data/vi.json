@@ -1,5 +1,14 @@
 {
   "messages": {
+    "Choose a take": "Chọn bản thu",
+    "Take A": "Bản A",
+    "Take B": "Bản B",
+    "Take C": "Bản C",
+    "Take C+": "Bản C+",
+    "Take D": "Bản D",
+    "Take E": "Bản E",
+    "Shadows": "Bóng đổ",
+    "Sun shadows at High quality. Off draws a soft spot under each unit and building instead, which phones draw much faster (Off by default on phones).": "Bóng nắng ở chất lượng Cao. Tắt thì vẽ một vệt bóng mờ dưới mỗi quân và công trình, điện thoại vẽ nhanh hơn nhiều (mặc định Tắt trên điện thoại).",
     "Fly: tap the Fly tile": "Bay: chạm ô Bay",
     "Click the glowing pad beside the road.": "Nhấp vào bệ đang sáng bên đường.",
     "Click the glowing pad beside the road, then pick a crew.": "Nhấp vào bệ đang sáng bên đường, rồi chọn một đội.",
